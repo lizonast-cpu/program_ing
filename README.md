@@ -1,1 +1,1 @@
-# program_ing
+программа на языке prolog.
